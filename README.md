@@ -1,1 +1,1 @@
-"# mobile-apps monorepo" 
+"# backend supabase repo" 
